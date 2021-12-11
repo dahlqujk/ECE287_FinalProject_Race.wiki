@@ -30,6 +30,8 @@ Blue Player: The blue player is controlled by the inputs from a keyboard sending
 
 This project was the work of not only myself and my partner but also the help of our classmates. As stated above, Obed did the research to find a VGA code that we could use. Other classmates that helped were as include: 
 
+Obed, Jared, and Reid: [https://github.com/ReidTHolskey/final_project/wiki](https://github.com/ReidTHolskey/final_project/wiki)
+
 Rob Lytton & Erik Johnson: Created and explained how to utilize the PS2 port in order to use a keyboard in this project. 
 
 Sonny Grooms: Helped with debugging and creating the jump function for the players. 
